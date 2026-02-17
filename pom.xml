@@ -39,6 +39,12 @@
 			<scope>test</scope>
 		</dependency>
 		<dependency>
+		    <groupId>io.github.hakky54</groupId>
+		    <artifactId>consolecaptor</artifactId>
+		    <version>1.0.4</version>
+		    <scope>test</scope>
+		</dependency>
+		<dependency>
 			<groupId>org.assertj</groupId>
 			<artifactId>assertj-swing</artifactId>
 			<version>${assertj-swing.version}</version>
