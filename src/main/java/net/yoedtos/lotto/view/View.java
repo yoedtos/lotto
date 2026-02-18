@@ -1,0 +1,18 @@
+package net.yoedtos.lotto.view;
+
+public class View {
+	private View() {}
+
+	public class Constants {
+		private Constants() {}
+		
+		public static final int BORDER_TOP = 10;
+		public static final int BORDER_BOTTOM = 10;
+		public static final int BORDER_LEFT = 10;
+		public static final int BORDER_RIGHT = 10;
+		public static final int BUTTON_WIDTH = 200;
+		public static final int BUTTON_HEIGHT = 40;
+		public static final int GRID_HGAP = 15;
+		public static final int GRID_VGAP = 5;
+	}
+}
