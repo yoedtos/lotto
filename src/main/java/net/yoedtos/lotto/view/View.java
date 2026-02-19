@@ -14,5 +14,6 @@ public class View {
 		public static final int BUTTON_HEIGHT = 40;
 		public static final int GRID_HGAP = 15;
 		public static final int GRID_VGAP = 5;
+		public static final int CELL_SIZE = 100;
 	}
 }
