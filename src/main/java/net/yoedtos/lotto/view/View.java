@@ -1,6 +1,10 @@
 package net.yoedtos.lotto.view;
 
+import net.yoedtos.lotto.model.LottoType;
+
 public class View {
+	public record ComboValues(LottoType lottoType, int quantity) {}
+	
 	private View() {}
 
 	public class Constants {
@@ -15,5 +19,6 @@ public class View {
 		public static final int GRID_HGAP = 15;
 		public static final int GRID_VGAP = 5;
 		public static final int CELL_SIZE = 100;
+		
 	}
 }

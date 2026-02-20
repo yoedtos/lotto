@@ -15,6 +15,7 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import net.yoedtos.lotto.model.LottoType;
+import net.yoedtos.lotto.view.View.ComboValues;
 
 class SelectPanelTest {
 	private SelectPanel selectPanel;

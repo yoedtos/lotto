@@ -18,8 +18,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import net.yoedtos.lotto.model.LottoType;
-
-record ComboValues(LottoType lottoType, int quantity) {}
+import net.yoedtos.lotto.view.View.ComboValues;
 
 @SuppressWarnings("serial")
 public class SelectPanel extends JPanel {
