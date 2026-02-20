@@ -28,6 +28,8 @@ public class View {
 		public static final int GRID_HGAP = 15;
 		public static final int GRID_VGAP = 5;
 		public static final int CELL_SIZE = 100;
+		public static final int SEPARATOR_WIDTH = 11;
+		public static final int SEPARATOR_HEIGHT = 60;
 		
 		public static final String CUSTOM_FONT = "font/Spicy-Sale.ttf";
 	}
