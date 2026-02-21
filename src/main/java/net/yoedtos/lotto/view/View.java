@@ -30,6 +30,8 @@ public class View {
 		public static final int CELL_SIZE = 100;
 		public static final int SEPARATOR_WIDTH = 11;
 		public static final int SEPARATOR_HEIGHT = 60;
+		public static final int MAIN_HGAP = 10;
+		public static final int MAIN_VGAP = 10;
 		
 		public static final String CUSTOM_FONT = "font/Spicy-Sale.ttf";
 	}
