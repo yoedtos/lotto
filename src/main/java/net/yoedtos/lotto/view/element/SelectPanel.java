@@ -35,7 +35,9 @@ public class SelectPanel extends JPanel {
 		setLayout(new GridLayout(2, 2, GRID_HGAP, GRID_VGAP));
 
 		quantityCombo = new JComboBox<>(buildIntStringArray(MIN_QUANTITY, MAX_QUANTITY));
+		quantityCombo.setName("quantity");
 		lottoTypeCombo = new JComboBox<>(LottoType.values());
+		lottoTypeCombo.setName("lottoType");
 		lottoTypeCombo.setRenderer(new CellRenderer());
 
 		add(new JLabel("Quantity"));
